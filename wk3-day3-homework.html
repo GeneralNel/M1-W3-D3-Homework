@@ -95,6 +95,31 @@
       squareNumber(num);
     });
 
+    var halfButton = document.getElementById("half-button");
+    halfButton.addEventListener("click", function () {
+      var num = document.getElementById("half-input").value;
+      halfNumber(num);
+    });
+
+    var percentButton = document.getElementById("percent-button");
+    percentButton.addEventListener("click", function () {
+      var num1 = document.getElementById("percent1-input").value;
+      var num2 = document.getElementById("percent2-input").value;
+      fractionNumbers(num1, num2);
+    });
+
+    var intButton = document.getElementById("int-button");
+    intButton.addEventListener("click", function () {
+      var num = document.getElementById("int-input").value;
+      integerNumber(num);
+    });
+
+    var areaButton = document.getElementById("area-button");
+    areaButton.addEventListener("click", function () {
+      var radius = document.getElementById("area-input").value;
+      areaOfCircle(radius);
+    });
+
   </script>
 </body>
 
